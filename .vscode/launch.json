@@ -1,0 +1,27 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "MQTT Publisher",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build MqttTest",
+      "program": "${workspaceFolder}/MqttTest/bin/Debug/net8.0/MqttTest.dll",
+      "args": ["pub"],
+      "cwd": "${workspaceFolder}/MqttTest",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "MQTT Subscriber",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build MqttTest",
+      "program": "${workspaceFolder}/MqttTest/bin/Debug/net8.0/MqttTest.dll",
+      "args": ["sub"],
+      "cwd": "${workspaceFolder}/MqttTest",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    }
+  ]
+}
